@@ -35,6 +35,7 @@
 | [0096-unique-binary-search-trees](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [2409-count-days-spent-together](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -278,6 +279,7 @@
 | [0069-sqrtx](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [1201-ugly-number-iii](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -482,6 +484,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Enumeration
 |  |
 | ------- |
@@ -620,9 +623,26 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mohanes139-cell/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
